@@ -1,9 +1,11 @@
 import http from "http"
 import dotenv from "dotenv"
 import app from "./app.js";
-import { log } from "console";
+import connectDb from "./config/db.js"
 
 dotenv.config();
+
+connectDb();
 
 const server=http.createServer(app)
 
